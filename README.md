@@ -5,7 +5,8 @@ A desktop search engine that indexes 30 documents and gives you **live autocompl
 > **CMPE 201: Data Structures and Algorithms** · Final Project
 > Polytechnic University of the Philippines · 1st Semester, AY 2026-2027
 
-![Screenshot of the search engine](screenshot.png)
+<img width="820" height="640" alt="screenshot" src="https://github.com/user-attachments/assets/6b5163bb-4802-4396-8736-bda29cf9cb5e" />
+
 
 ## Features
 
