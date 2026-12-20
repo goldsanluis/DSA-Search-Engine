@@ -25,6 +25,10 @@ def correct(word, word_freq, max_dist=2):
     word = word.lower()
     if word in word_freq:
         return None
+    # short words allow only 1 edit, otherwise unrelated words look "close"
+    # (e.g. "sql" -> "so", "react" -> "each")
+    if len(word) <= 5:
+        max_dist = min(max_dist, 1)
     best = None
     for candidate, freq in word_freq.items():
         if abs(len(candidate) - len(word)) > max_dist:
