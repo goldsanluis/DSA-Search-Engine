@@ -1,0 +1,5 @@
+dijkstra [('doc10_dijkstra_shortest_path.txt', 0.1077), ('doc24_routing_protocols.txt', 0.0389), ('doc06_heaps_priority_queues.txt', 0.0334)]
+binary search [('doc08_binary_search_algorithm.txt', 0.6317), ('doc04_binary_search_trees.txt', 0.4946), ('doc06_heaps_priority_queues.txt', 0.2018)]
+cache memory [('doc15_cache_memory_hierarchy.txt', 0.5688), ('doc14_cpu_architecture_pipelining.txt', 0.134), ('doc20_virtual_memory_paging.txt', 0.0967)]
+inverted index [('doc28_search_engines_inverted_index.txt', 0.39), ('doc03_hash_tables.txt', 0.2346), ('doc27_relational_databases_sql.txt', 0.0358)]
+microcontroller [('doc13_microcontrollers_and_arduino.txt', 0.125), ('doc17_fpga_and_verilog.txt', 0.0417)]

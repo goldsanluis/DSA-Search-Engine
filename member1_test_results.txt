@@ -1,0 +1,21 @@
+SEARCH & RANKING
+  [PASS] dijkstra: top = doc10_, expected doc10_
+  [PASS] binary search: top = doc08_, expected doc08_
+  [PASS] cache memory: top = doc15_, expected doc15_
+  [PASS] inverted index: top = doc28_, expected doc28_
+  [PASS] microcontroller: top = doc13_, expected doc13_
+AUTOCOMPLETE
+  [PASS] alg: ['algorithms', 'algorithm', 'algebra']
+  [PASS] bin: ['binary']
+  [PASS] net: ['network', 'networks', 'networking']
+  [PASS] mem: ['memory', 'memoization']
+AUTOCORRECT
+  [PASS] algoritm: algorithm (edit distance 1)
+  [PASS] dijksta: dijkstra (edit distance 1)
+  [PASS] binaary: binary (edit distance 1)
+  [PASS] microcontroler: microcontroller (edit distance 1)
+  [PASS] databse: database (edit distance 1)
+  [PASS] compilor: compiler (edit distance 1)
+  [PASS] netwrok: network (edit distance 2)
+
+16/16 tests passed
