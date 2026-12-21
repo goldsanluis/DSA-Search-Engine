@@ -96,7 +96,6 @@ The 16 tests cover 5 search queries, 4 autocomplete prefixes, and 7 autocorrect 
 ├── trie.py            Autocomplete
 ├── autocorrect.py     Edit distance and spelling correction
 ├── test_cases.py      Checks results against the standard test cases
-├── screenshot.png     Screenshot of the app
 └── dataset/docs/      The 30 shared documents (unmodified)
 ```
 
