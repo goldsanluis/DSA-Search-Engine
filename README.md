@@ -5,7 +5,17 @@ A desktop search engine that indexes 30 documents and gives you **live autocompl
 > **CMPE 201: Data Structures and Algorithms** · Final Project
 > Polytechnic University of the Philippines · 1st Semester, AY 2026-2027
 
-<img width="820" height="640" alt="screenshot" src="https://github.com/user-attachments/assets/6b5163bb-4802-4396-8736-bda29cf9cb5e" />
+## Screenshots
+
+### Ranked search
+<img width="820" alt="Ranked search results with highlighted words" src="https://github.com/user-attachments/assets/3dd8fda4-cd61-47ff-b6e8-936afa1a348b" />
+
+### Autocomplete
+<img width="820" alt="Autocomplete suggestions while typing" src="https://github.com/user-attachments/assets/765b893c-021b-47a7-bb20-96534c8bb755" />
+
+### Autocorrect
+<img width="820" alt="Did you mean prompt for a misspelled word" src="https://github.com/user-attachments/assets/3ef13f3c-0991-4f2b-acdd-c2d48de41652" />
+
 
 
 ## Features
@@ -78,6 +88,9 @@ Check the engine against the standard test cases in [`dataset/STANDARD_TEST_CASE
 ```bash
 python test_cases.py
 ```
+
+> [!NOTE]
+> Use `py test_cases.py` if `python` is not found.
 
 Expected output ends with:
 
