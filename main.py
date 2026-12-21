@@ -6,7 +6,6 @@ then opens the GUI.
 import sys
 from pathlib import Path
 
-from gui import SearchApp
 from index import SearchIndex
 from trie import Trie
 
@@ -23,13 +22,22 @@ def build_engine():
 
 
 def main():
+    """Check the dataset exists, build the engine, and open the window."""
     if not DOCS_FOLDER.is_dir():
         print(f"Cannot find the dataset folder: {DOCS_FOLDER}")
         print("Make sure the 'dataset/docs' folder is next to main.py.")
         sys.exit(1)
+    try:
+        from gui import SearchApp
+    except ModuleNotFoundError as error:
+        print(f"Cannot start the GUI: {error}")
+        if error.name in ("tkinter", "_tkinter"):
+            print("Tkinter is missing. On Linux, install it with: sudo apt install python3-tk")
+        else:
+            print("A project file is missing. Keep all the .py files in the same folder as main.py.")
+        sys.exit(1)
     index, trie = build_engine()
-    app = SearchApp(index, trie)
-    app.mainloop()
+    SearchApp(index, trie).mainloop()
 
 
 if __name__ == "__main__":

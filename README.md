@@ -51,7 +51,7 @@ python main.py
 ```
 
 > [!NOTE]
-> On some systems the command is `python3 main.py`.
+> If `python` is not found, use `py main.py` on Windows or `python3 main.py` on macOS and Linux.
 
 ## Usage Example
 
